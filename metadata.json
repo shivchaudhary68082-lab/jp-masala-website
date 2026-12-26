@@ -1,0 +1,6 @@
+{
+  "name": "JP Masala",
+  "description": "Official website for JP Masala, a pure Indian spices brand on NH58 (Palanpur-Ambaji Highway), Jalotra, Banaskantha, Gujarat, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #241712;
+  --color-brand-red: #a62e24;
+  --color-brand-red-hover: #8d251d;
+  --color-brand-gold: #d7a638;
+  --color-brand-gold-hover: #c5952b;
+  --color-brand-cream: #f3ebdd;
+  --color-brand-cream-soft: #ebe1d0;
+  --color-brand-green: #263d2c;
+  --color-brand-green-hover: #1d3022;
+  --color-brand-ink-muted: #5a463c;
+  --color-brand-cream-muted: #d6cbb9;
+  --color-brand-border: #d9cbb6;
+  --color-brand-border-dark: #3f2d25;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-brand-cream);
+    color: var(--color-brand-dark);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-red);
+    outline-offset: 3px;
+  }
+
+  .bg-brand-dark :focus-visible,
+  .bg-brand-green :focus-visible {
+    outline-color: var(--color-brand-gold);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
