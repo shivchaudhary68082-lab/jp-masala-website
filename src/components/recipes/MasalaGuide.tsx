@@ -59,7 +59,7 @@ export function MasalaGuide() {
           SMART MASALA GUIDE
         </p>
         <h2 className="mt-2 font-serif text-2xl sm:text-3xl lg:text-[2.15rem] font-bold leading-[1.15] text-brand-cream text-balance">
-          Your Dish, The Right JP Masala
+          Your Dish, The Right {SITE_INFO.brandName}
         </h2>
         <p className="mt-2.5 max-w-[62ch] font-sans text-sm sm:text-base leading-[1.6] text-brand-cream-muted">
           Type any Gujarati or Indian dish below to get instant spice recommendations from our 9 pure spices.
@@ -143,7 +143,7 @@ export function MasalaGuide() {
               </p>
               <h3 className="mt-1 font-serif text-xl sm:text-2xl font-bold text-brand-dark">
                 {result.isFallback
-                  ? `Best JP Masala staples for “${submittedDish}”`
+                  ? `Best ${SITE_INFO.brandName} staples for “${submittedDish}”`
                   : result.dishName}
               </h3>
               {result.isFallback ? (

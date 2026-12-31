@@ -172,10 +172,10 @@ export function WholesalePage() {
             Wholesale Supply Quick Facts
           </p>
           <h2 id="wholesale-quick-facts-heading" className="mt-1.5 font-serif text-xl sm:text-2xl font-semibold text-brand-dark">
-            Who can order bulk spices from JP Masala in Banaskantha?
+            Who can order bulk spices from {SITE_INFO.brandName} in Banaskantha?
           </h2>
           <p className="mt-3 font-sans text-sm sm:text-base leading-[1.7] text-brand-dark/90">
-            Hotels, roadside dhabas, caterers, and kirana retailers across Jalotra, Vadgam, Palanpur, Ambaji, Deesa, and nearby towns can order bulk spices directly from our NH58 mill. JP Masala supplies 5 kg+ bulk packing of weekly-fresh ground powders, blends, and whole seeds with rates confirmed on WhatsApp.
+            Hotels, roadside dhabas, caterers, and kirana retailers across Jalotra, Vadgam, Palanpur, Ambaji, Deesa, and nearby towns can order bulk spices directly from our NH58 mill. {SITE_INFO.brandName} supplies 5 kg+ bulk packing of weekly-fresh ground powders, blends, and whole seeds with rates confirmed on WhatsApp.
           </p>
         </aside>
       </Section>
@@ -198,7 +198,7 @@ export function WholesalePage() {
           eyebrow="Trade Advantages"
           subtitle="Built around freshness, consistent batches, and direct mill supply from NH58, Jalotra."
         >
-          <span id="b2b-advantages-heading">Why Businesses Buy From JP Masala</span>
+          <span id="b2b-advantages-heading">Why Businesses Buy From {SITE_INFO.brandName}</span>
         </Heading>
 
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
@@ -370,7 +370,7 @@ export function WholesalePage() {
                   Products Wanted <span className="text-brand-red" aria-hidden="true">*</span>
                 </legend>
                 <p className="mt-1 font-sans text-xs text-brand-ink-muted">
-                  Select one or more JP Masala spices.
+                  Select one or more {SITE_INFO.brandName} spices.
                 </p>
 
                 <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">

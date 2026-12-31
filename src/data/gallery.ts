@@ -2,10 +2,8 @@ export interface GalleryPhotoItem {
   id: string;
   title: string;
   titleGu: string;
-  placeholderLabel: string;
   alt: string;
-  /** Optional real image URL or ES-imported static asset once studio photography is ready. */
-  src?: string;
+  src: string;
 }
 
 export const BRAND_GALLERY_PHOTOS: GalleryPhotoItem[] = [
@@ -13,42 +11,42 @@ export const BRAND_GALLERY_PHOTOS: GalleryPhotoItem[] = [
     id: 'retail-pouches',
     title: 'Retail Zip-Lock Pouches',
     titleGu: 'રિટેલ ઝિપ-લોક પાઉચ',
-    placeholderLabel: '[REAL PHOTO: Retail Transparent-Window Zip-Lock Pouches]',
-    alt: 'JP Masala retail transparent-window zip-lock spice pouches',
+    alt: 'JP Masala Jalotra retail transparent-window zip-lock spice pouches',
+    src: '/images/gallery/retail-pouches.jpg',
   },
   {
     id: 'whole-red-chillies',
     title: 'Grade-A Whole Red Chillies',
     titleGu: 'ગ્રેડ-A આખા લાલ મરચાં',
-    placeholderLabel: '[REAL PHOTO: Hand-Selected Grade-A Whole Red Chillies]',
-    alt: 'Hand-selected Grade-A whole red chillies sourced for JP Masala',
+    alt: 'Hand-selected Grade-A whole red chillies sourced for JP Masala Jalotra',
+    src: '/images/gallery/whole-chillies.jpg',
   },
   {
     id: 'sun-drying-process',
     title: 'Natural Sun-Drying',
     titleGu: 'કુદરતી તડકામાં સૂકવણી',
-    placeholderLabel: '[REAL PHOTO: Natural Sun-Drying Process]',
     alt: 'Whole spices undergoing natural sun-drying before cleaning and grinding',
+    src: '/images/gallery/sun-drying.jpg',
   },
   {
     id: 'ground-spice-texture',
     title: 'Fresh Ground Texture',
     titleGu: 'દર અઠવાડિયે તાજું દળેલું',
-    placeholderLabel: '[REAL PHOTO: Weekly Fresh Ground Spice Texture]',
-    alt: 'Close-up of weekly fresh ground JP Masala spice powder texture',
+    alt: 'Close-up of weekly fresh ground JP Masala Jalotra spice powder texture',
+    src: '/images/gallery/fresh-ground-texture.jpg',
   },
   {
     id: 'bulk-wholesale-packing',
     title: 'Bulk Wholesale Packing',
     titleGu: 'હોલસેલ અને બલ્ક પેકિંગ',
-    placeholderLabel: '[REAL PHOTO: Bulk Wholesale Packing]',
-    alt: 'JP Masala bulk wholesale sacks and packing for hotels and kirana stores',
+    alt: 'JP Masala Jalotra bulk wholesale sacks and packing for hotels and kirana stores',
+    src: '/images/gallery/bulk-wholesale-packing.jpg',
   },
   {
     id: 'nh58-storefront',
     title: 'Storefront on NH58 Jalotra',
     titleGu: 'NH58 જલોતરા શોપ',
-    placeholderLabel: '[REAL PHOTO: JP Masala Storefront on NH58 Jalotra]',
-    alt: 'JP Masala storefront beside Sawan Hotel on NH58 Jalotra, Banaskantha',
+    alt: 'JP Masala Jalotra storefront beside Sawan Hotel on NH58 Jalotra, Banaskantha',
+    src: '/images/gallery/nh58-storefront.jpg',
   },
 ];

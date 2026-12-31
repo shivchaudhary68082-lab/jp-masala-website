@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
-import { Button, Heading, PhotoPlaceholder, Section } from '../components/ui';
+import { Button, Heading, Section } from '../components/ui';
 import {
   buildWhatsAppEnquiryUrl,
   DEFAULT_WHATSAPP_MESSAGE,
@@ -209,13 +209,20 @@ export function OurStoryPage() {
                   isReversed ? 'lg:order-1' : 'lg:order-2',
                 ].join(' ')}
               >
-                <PhotoPlaceholder
-                  label={chapter.photoLabel}
-                  caption={`${chapter.numeral} — ${chapter.title}`}
-                  tone="dark"
-                  aspectClass="aspect-[4/3]"
-                  className={isDark ? 'border-brand-gold/35' : ''}
-                />
+                <div
+                  className={[
+                    'overflow-hidden rounded-xl border bg-brand-dark aspect-[4/3]',
+                    isDark ? 'border-brand-gold/35' : 'border-brand-border',
+                  ].join(' ')}
+                >
+                  <img
+                    src={chapter.photoSrc}
+                    alt={chapter.photoAlt}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full aspect-[4/3] object-cover"
+                  />
+                </div>
               </div>
             </div>
           </Section>
@@ -229,7 +236,7 @@ export function OurStoryPage() {
             as="h2"
             tone="light"
             eyebrow="Direct From Jalotra, NH58"
-            subtitle="Explore all 9 pure JP Masala spices, see our 5-step weekly-fresh process, or enquire directly on WhatsApp."
+            subtitle={`Explore all 9 pure ${SITE_INFO.brandName} spices, see our 5-step weekly-fresh process, or enquire directly on WhatsApp.`}
           >
             <span id="story-cta-heading">Taste Weekly-Fresh Spices</span>
           </Heading>

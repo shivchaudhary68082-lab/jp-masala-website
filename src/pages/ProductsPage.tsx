@@ -33,7 +33,7 @@ export function ProductsPage() {
     updatePageSeo({
       title: `Pure Spices & Chilli Powder | ${SITE_INFO.brandName} Palanpur & Jalotra`,
       description:
-        'Freshly ground chilli powder & pure spices in Palanpur & Jalotra: Guntur Reshampatti, Teja, Kashmiri, Salem turmeric, dhana-jeeru, cumin & blends.',
+        'Freshly ground chilli powder & pure spices in Palanpur & Jalotra: Guntur Reshampatti, Teja, Kashmiri, Selam turmeric (Selam Haldar), dhana-jeeru, cumin & blends.',
       path: '/products',
     });
 
@@ -133,7 +133,7 @@ export function ProductsPage() {
             as="h1"
             tone="light"
             eyebrow={SITE_INFO.categoryLabel}
-            subtitle={`Freshly ground chilli powder manufacturer & pure spices in Palanpur & Jalotra (NH58) — Guntur Reshampatti, Teja, Kashmiri, Salem turmeric, dhana-jeeru, Unjha-region whole cumin, Garam Masala, and Tea Masala.`}
+            subtitle={`Freshly ground chilli powder manufacturer & pure spices in Palanpur & Jalotra (NH58) — Guntur Reshampatti, Teja, Kashmiri, Selam turmeric (Selam Haldar), dhana-jeeru, Unjha-region whole cumin, Garam Masala, and Tea Masala.`}
           >
             Our Spices
           </Heading>
@@ -192,10 +192,10 @@ export function ProductsPage() {
                   Catalog awaiting verified products
                 </p>
                 <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text-brand-dark">
-                  [PLACEHOLDER: Real JP Masala Product List]
+                  [PLACEHOLDER: Real {SITE_INFO.brandName} Product List]
                 </h2>
                 <p className="mt-3 max-w-[65ch] font-sans text-base leading-relaxed text-brand-ink-muted">
-                  No invented spices, prices, pack sizes, or dry fruits are shown here. Paste your verified JP Masala products inside{' '}
+                  No invented spices, prices, pack sizes, or dry fruits are shown here. Paste your verified {SITE_INFO.brandName} products inside{' '}
                   <span className="font-mono text-sm text-brand-dark">src/data/products.ts</span> and they will appear automatically in this responsive grid with dynamic category filters and detail pages.
                 </p>
 
@@ -213,7 +213,7 @@ export function ProductsPage() {
                   ) : (
                     <Button to="/contact" variant="whatsapp">
                       <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                      Contact JP Masala
+                      Contact {SITE_INFO.brandName}
                     </Button>
                   )}
 

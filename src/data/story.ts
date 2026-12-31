@@ -5,7 +5,8 @@ export interface StoryChapter {
   subtitle: string;
   body: string;
   highlights: string[];
-  photoLabel: string;
+  photoSrc: string;
+  photoAlt: string;
   surface: 'dark' | 'cream';
 }
 
@@ -14,11 +15,12 @@ export interface QualityStep {
   title: string;
   summary: string;
   detail: string;
-  photoLabel: string;
+  photoSrc: string;
+  photoAlt: string;
 }
 
 export const STORY_HERO = {
-  eyebrow: 'Our Story • JP Masala',
+  eyebrow: 'Our Story • JP Masala Jalotra',
   headline: 'From the Heart of India to the Heart of Every Kitchen.',
   subheading:
     "Rooted in a farming family's eye for raw crops, started by our father in November 2024 on NH58 (Palanpur–Ambaji Highway), Jalotra, Gujarat — hand-selecting Grade-A whole spices and grinding them fresh in small weekly batches.",
@@ -30,13 +32,14 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     label: 'The Origin',
     title: 'The Origin',
     subtitle: "Hand-Selected Grade-A Crops & Farmer's Authority",
-    body: 'Started by our father in November 2024 in Jalotra (NH58). Coming from a farming family, he personally travels to inspect and hand-select Grade-A raw whole spices—Guntur Reshampatti and Teja chillies, Kashmiri red chillies, Salem turmeric, and whole cumin and coriander seeds—never relying on blind middlemen.',
+    body: 'Started by our father in November 2024 in Jalotra (NH58). Coming from a farming family, he personally travels to inspect and hand-select Grade-A raw whole spices—Guntur Reshampatti and Teja chillies, Kashmiri red chillies, Selam turmeric (Selam Haldar), and whole cumin and coriander seeds—never relying on blind middlemen.',
     highlights: [
       'Started in November 2024 on NH58, Jalotra, Gujarat',
       'Direct inspection by a farming-family eye',
       'Grade-A whole chillies, turmeric, cumin, and coriander',
     ],
-    photoLabel: '[REAL BRAND STORY PHOTO PLACEHOLDER]',
+    photoSrc: '/images/story/story-origin.jpg',
+    photoAlt: '01 — The Origin: Hand-selected Grade-A whole spices sourced for JP Masala Jalotra in Jalotra, NH58',
     surface: 'cream',
   },
   {
@@ -50,7 +53,8 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       'Freshly ground weekly in variety-wise batches',
       'Transparent-window airtight zip-lock retail pouches',
     ],
-    photoLabel: '[REAL BRAND STORY PHOTO PLACEHOLDER]',
+    photoSrc: '/images/story/story-essence.jpg',
+    photoAlt: '02 — The Essence: Natural sun-drying and weekly small-batch freshness at JP Masala Jalotra',
     surface: 'dark',
   },
   {
@@ -64,13 +68,14 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       'Direct mill-fresh retail and wholesale rates on WhatsApp',
       'Direct ordering on WhatsApp from Jalotra, NH58',
     ],
-    photoLabel: '[REAL BRAND STORY PHOTO PLACEHOLDER]',
+    photoSrc: '/images/story/story-experience.jpg',
+    photoAlt: '03 — The Experience: Fresh JP Masala Jalotra spices trusted by families, hotels, and caterers',
     surface: 'cream',
   },
 ];
 
 export const QUALITY_INTRO = {
-  eyebrow: 'How We Work • JP Masala',
+  eyebrow: 'How We Work • JP Masala Jalotra',
   headline: 'Hand-Selected Grade-A Spices. Sun-Dried Naturally. Ground Fresh Every Week.',
   subheading:
     'Five straightforward steps we actually follow in Jalotra, Banaskantha—from inspecting raw whole crops to sealing retail zip-lock pouches and bulk packs.',
@@ -82,8 +87,10 @@ export const QUALITY_STEPS: QualityStep[] = [
     title: 'Personal Grade-A Sourcing',
     summary: 'Inspected by hand before it enters the mill.',
     detail:
-      'Our father personally travels to inspect and hand-pick Grade-A raw whole spices—Guntur Reshampatti & Teja chillies, Kashmiri chillies, Salem turmeric, and clean whole cumin and coriander seeds.',
-    photoLabel: '[REAL PROCESS PHOTO PLACEHOLDER]',
+      'Our father personally travels to inspect and hand-pick Grade-A raw whole spices—Guntur Reshampatti & Teja chillies, Kashmiri chillies, Selam turmeric (Selam Haldar), and clean whole cumin and coriander seeds.',
+    photoSrc: '/images/process/step-01-sourcing.jpg',
+    photoAlt:
+      'Hand-selected glossy Grade-A whole red chillies inspected before milling at JP Masala Jalotra',
   },
   {
     numeral: '02',
@@ -91,7 +98,8 @@ export const QUALITY_STEPS: QualityStep[] = [
     summary: 'Dried naturally in open sunlight.',
     detail:
       'Selected raw spices are dried naturally in sunlight to remove excess moisture cleanly without harsh chemical treatments or artificial dryers.',
-    photoLabel: '[REAL PROCESS PHOTO PLACEHOLDER]',
+    photoSrc: '/images/gallery/sun-drying.jpg',
+    photoAlt: 'Whole spices drying naturally in open sunlight without artificial dryers',
   },
   {
     numeral: '03',
@@ -99,7 +107,8 @@ export const QUALITY_STEPS: QualityStep[] = [
     summary: 'Dust, stalks, and impurities removed by hand and screening.',
     detail:
       'After sun-drying, whole spices are carefully cleaned and sorted to remove dust, stalks, and impurities so only clean raw material enters the mill.',
-    photoLabel: '[REAL PROCESS PHOTO PLACEHOLDER]',
+    photoSrc: '/images/process/step-03-cleaning.jpg',
+    photoAlt: 'Hand-cleaned and dust-free whole coriander seeds sorted before grinding',
   },
   {
     numeral: '04',
@@ -107,7 +116,8 @@ export const QUALITY_STEPS: QualityStep[] = [
     summary: 'Fresh weekly batches kept strictly separate by variety.',
     detail:
       'Instead of storing old ground stock for months, we grind in small batches every week using a blower-assisted pulverizer with cyclone dust-free collection—minimising heat build-up, preserving natural oils and deep colour, and keeping Teja, Reshampatti, and Kashmiri batches strictly separate.',
-    photoLabel: '[REAL PROCESS PHOTO PLACEHOLDER]',
+    photoSrc: '/images/process/step-04-grinding.jpg',
+    photoAlt: 'Freshly ground vibrant red chilli powder straight from the weekly small-batch mill',
   },
   {
     numeral: '05',
@@ -115,6 +125,7 @@ export const QUALITY_STEPS: QualityStep[] = [
     summary: 'Sealed to show real colour and protect aroma.',
     detail:
       'Retail spices are sealed in airtight transparent-window zip-lock pouches to showcase true spice colour and protect aroma after opening; dedicated bulk packing is prepared for wholesale, hotel, and catering kitchens.',
-    photoLabel: '[REAL PROCESS PHOTO PLACEHOLDER]',
+    photoSrc: '/images/gallery/retail-pouches.jpg',
+    photoAlt: 'Airtight transparent-window zip-lock spice pouches packed fresh at JP Masala Jalotra',
   },
 ];

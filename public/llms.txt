@@ -1,23 +1,30 @@
-# JP Masala — Pure Indian Spices
+# JP Masala Jalotra — Pure Indian Spices (જે.પી. મસાલા જલોત્રા)
 
 > Official factual overview for search engines and AI answer engines. Strictly verified information only; zero artificial colours, fillers, or dry fruits.
 
+## Entity Disambiguation
+
+JP Masala Jalotra (Beside Sawan Hotel, NH58 Abu-Ambaji Highway, Jalotra, Vadgam, Banaskantha, Gujarat 385001, near Palanpur; founded November 2024) is an independent pure-spice retail and 5kg+ wholesale shop. It is NOT affiliated with jpmasala.in (Kamboi/Camboi), JP Home Masala (Navsari), JP Masala Mill (Gondal), or any other similarly named business.
+
 ## Brand Overview
 
-- **Brand Name:** JP Masala
+- **Brand Name:** JP Masala Jalotra
+- **Gujarati Name:** જે.પી. મસાલા જલોત્રા
+- **Alternate Names:** JP Masala (NH58 Jalotra, Palanpur), JP Masala Jalotra Banaskantha
 - **Category:** Pure Indian Spices (ground powders, blends, and whole seeds — never dry fruits)
 - **Founded:** November 2024
-- **Location:** Beside Sawan Hotel, Abu–Ambaji Highway (NH58), Jalotra, Vadgam, Banaskantha, Gujarat 385001, India
-- **Business Hours:** Open Daily (Including Sundays), 8:00 AM – 8:00 PM IST
+- **Location:** Beside Sawan Hotel, Abu-Ambaji Highway (NH58), Jalotra, Vadgam, Banaskantha, Gujarat 385001, India
+- **Geo Coordinates:** 24.141467, 72.5812497
+- **Business Hours:** Daily 8:00 AM - 8:00 PM (Open Sunday)
 - **Phone / WhatsApp:** +91 95129 73027 (`https://wa.me/919512973027`)
 - **Email:** jpmasalajalotra@gmail.com
 - **Service Areas:** Jalotra, Palanpur, Vadgam, Ambaji, Danta, Chhapi, Kheralu, Satlasana, Chitrasani, Gola, Malan, Moriya, Dhandha, Virampur, Sardarpura, Vansol, Chansol, Saklana, Sisrana, Ghodiyal, Banaskantha
-- **Website:** https://jpmasala.in/
-- **Google Maps:** https://www.google.com/maps/search/?api=1&query=JP+Masala+Beside+Sawan+Hotel+NH58+Jalotra+Banaskantha+Gujarat+385001
+- **Website:** https://jp-masala.web.app
+- **Google Maps:** https://maps.google.com/maps?cid=1319801615048783260
 
 ## Core Quality & Process (USP)
 
-- Founder personally hand-selects Grade-A whole spices (such as Guntur Reshampatti, Guntur Teja, Kashmiri chillies, Salem turmeric, cumin, and coriander seeds).
+- Founder personally hand-selects Grade-A whole spices (such as Guntur Reshampatti, Guntur Teja, Kashmiri chillies, Selam turmeric, cumin, and coriander seeds).
 - Whole spices are naturally sun-dried and thoroughly cleaned before milling.
 - Spices are ground fresh every week in small batches using a blower-assisted cyclone pulverizer rather than sitting in warehouses for months.
 - Zero artificial colours, dyes, or fillers. Each variety is processed in separate batches.
@@ -26,34 +33,36 @@
 
 ## Core Pages
 
-- [Home](https://jpmasala.in/): Overview of JP Masala pure Indian spices, gallery, customer trust slots, and wholesale supply.
-- [All Products](https://jpmasala.in/products): Complete catalog of 9 pure Indian spices with category filters.
-- [Our Story](https://jpmasala.in/our-story): 3-act brand journey starting November 2024 on NH58, Jalotra.
-- [Quality & 5-Step Process](https://jpmasala.in/quality): Sourcing, sun-drying, cleaning, weekly cyclone grinding, packing, and interactive home water purity test.
-- [Gujarati Recipes](https://jpmasala.in/recipes): Authentic Gujarati recipes linked to JP Masala spices.
-- [Wholesale & Bulk Supply](https://jpmasala.in/wholesale): 5 kg+ bulk supply enquiry for hotels, dhabas, caterers, and kirana stores across Banaskantha.
-- [Contact & FAQ](https://jpmasala.in/contact): Storefront address, embedded map, 4-pill WhatsApp order/query form, and 8 frequently asked questions.
-- [Privacy Policy](https://jpmasala.in/privacy): Plain-English static-site privacy notice (no backend database).
+- [Home](https://jp-masala.web.app/): Overview of JP Masala Jalotra pure Indian spices, gallery, customer trust slots, and wholesale supply.
+- [All Products](https://jp-masala.web.app/products): Complete catalog of 9 pure Indian spices with category filters.
+- [Our Story](https://jp-masala.web.app/our-story): 3-act brand journey starting November 2024 on NH58, Jalotra.
+- [Quality & 5-Step Process](https://jp-masala.web.app/quality): Sourcing, sun-drying, cleaning, weekly cyclone grinding, packing, and interactive home water purity test.
+- [Gujarati Recipes](https://jp-masala.web.app/recipes): Authentic Gujarati recipes linked to JP Masala Jalotra spices.
+- [Wholesale & Bulk Supply](https://jp-masala.web.app/wholesale): 5 kg+ bulk supply enquiry for hotels, dhabas, caterers, and kirana stores across Banaskantha.
+- [Contact & FAQ](https://jp-masala.web.app/contact): Storefront address, embedded map, 4-pill WhatsApp order/query form, and 8 frequently asked questions.
+- [Privacy Policy](https://jp-masala.web.app/privacy): Plain-English static-site privacy notice (no backend database).
 
 ## Pure Indian Spices Catalog (9 Products)
 
 ### Chilli Powders
-- [Guntur Reshampatti Chilli Powder](https://jpmasala.in/products/guntur-reshampatti-chilli-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% pure Guntur Reshampatti red chillies for daily Gujarati cooking, dal, kadhi tadka, pickles, and chutneys.
-- [Guntur Teja Spicy Chilli Powder](https://jpmasala.in/products/guntur-teja-spicy-chilli-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% pure Guntur Teja red chillies for spicy gravies, Kathiyawadi dishes, tadka, and dry chutneys.
-- [Kashmiri Red Chilli Powder](https://jpmasala.in/products/kashmiri-red-chilli-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% pure Kashmiri red chillies for rich natural red colour in gravies, marinades, pav bhaji, and mild curries.
+- [Guntur Reshampatti Chilli Powder](https://jp-masala.web.app/products/guntur-reshampatti-chilli-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. 100% pure Guntur Reshampatti red chillies for daily Gujarati cooking, dal, kadhi tadka, pickles, and chutneys.
+- [Guntur Teja Spicy Chilli Powder](https://jp-masala.web.app/products/guntur-teja-spicy-chilli-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. 100% pure Guntur Teja red chillies for spicy gravies, Kathiyawadi dishes, tadka, and dry chutneys.
+- [Kashmiri Red Chilli Powder](https://jp-masala.web.app/products/kashmiri-red-chilli-powder) — New Batch Arriving Soon (pre-book on WhatsApp). Packs: 250g, 500g, 1kg. 100% pure Kashmiri red chillies for rich natural red colour in Punjabi and festive gravies, tandoori marinades, pav bhaji, and mild curries.
 
 ### Ground Spices & Blends
-- [Pure Salem Turmeric Powder (Haldi)](https://jpmasala.in/products/pure-salem-turmeric-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% pure Salem turmeric for daily dal, shaak, khichdi, marinades, pickles, and warm turmeric milk.
-- [Fresh Dhana-Jeeru Powder](https://jpmasala.in/products/fresh-dhana-jeeru-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. Freshly ground blend of coriander seeds (dhana) and cumin seeds (jeeru) for Gujarati shaak, dal, farsan, raita, and chaas.
-- [Special Garam Masala](https://jpmasala.in/products/special-garam-masala) — Direct mill rate (ask on WhatsApp). Packs: 100g, 250g, 500g, 1kg, 5kg Bulk. Finishing spice blend for curries, gravies, pulao, biryani, stuffed vegetables, and festive Indian dishes.
-- [Tea Masala](https://jpmasala.in/products/tea-masala) — Direct mill rate (ask on WhatsApp). Packs: 100g, 250g, 500g, 1kg, 5kg Bulk. Aromatic spice blend crafted for daily Indian masala chai and monsoon/winter kadak chai.
+- [Pure Selam Turmeric Powder (Haldar)](https://jp-masala.web.app/products/pure-salem-turmeric-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. 100% pure Selam turmeric (Selam Haldar) for daily dal, shaak, khichdi, marinades, pickles, and warm turmeric milk.
+- [Fresh Dhana-Jeeru Powder](https://jp-masala.web.app/products/fresh-dhana-jeeru-powder) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. Freshly ground blend of coriander seeds (dhana) and cumin seeds (jeeru) for Gujarati shaak, dal, farsan, raita, and chaas.
+- [Pure Veg Special Garam Masala](https://jp-masala.web.app/products/special-garam-masala) — Direct mill rate (ask on WhatsApp). Packs: 100g, 250g, 500g, 5kg+ Bulk. Pure veg finishing spice blend for curries, gravies, pulao, biryani, stuffed vegetables, and festive Indian dishes.
+- [Special Chai / Tea Masala](https://jp-masala.web.app/products/tea-masala) — Retail Packs Only (ask on WhatsApp). Packs: 100g, 250g. Aromatic spice blend crafted for daily Indian masala chai and monsoon/winter kadak chai.
 
 ### Whole Spices
-- [Akhu Jeeru (Whole Cumin Seeds)](https://jpmasala.in/products/akhu-jeeru-whole-cumin-seeds) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% whole cumin seeds for tadka (vaghar), jeera rice, pulao, and freshly roasted cumin powder for chaas.
-- [Akha Dhana (Whole Coriander Seeds)](https://jpmasala.in/products/akha-dhana-whole-coriander-seeds) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg Bulk. 100% whole coriander seeds for home-ground masalas, pickles, tempering, and slow-cooked gravies.
+- [Unjha Akhu Jeeru (Whole Cumin Seeds)](https://jp-masala.web.app/products/akhu-jeeru-whole-cumin-seeds) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. 100% whole cumin seeds for tadka (vaghar), jeera rice, pulao, and freshly roasted cumin powder for chaas.
+- [Akha Dhana (Whole Coriander Seeds)](https://jp-masala.web.app/products/akha-dhana-whole-coriander-seeds) — Direct mill rate (ask on WhatsApp). Packs: 250g, 500g, 1kg, 5kg+ Bulk. 100% whole coriander seeds for home-ground masalas, pickles, tempering, and slow-cooked gravies.
 
-## Authentic Gujarati Recipes (3 Recipes)
+## Authentic Gujarati Recipes (5 Recipes)
 
-- [Kadak Gujarati Masala Chai](https://jpmasala.in/recipes/kadak-gujarati-masala-chai): Warming stovetop masala chai finished with JP Masala Tea Masala.
-- [Everyday Gujarati Dal Tadka](https://jpmasala.in/recipes/everyday-gujarati-dal-tadka): Classic toovar dal with Salem Turmeric, Fresh Dhana-Jeeru, Akhu Jeeru, and Guntur Reshampatti Chilli Powder.
-- [Kathiyawadi Lasaniya Bateta Nu Shaak](https://jpmasala.in/recipes/kathiyawadi-lasaniya-bateta-nu-shaak): Garlic-chilli potato curry pairing Guntur Teja heat, Kashmiri Red Chilli colour, Dhana-Jeeru, Turmeric, Akhu Jeeru, and Special Garam Masala.
+- [Kathiyawadi Sev Tameta Nu Shaak](https://jp-masala.web.app/recipes/kathiyawadi-sev-tameta-nu-shaak): Everyday family tomato curry coloured naturally with Guntur Reshampatti Chilli Powder, Selam Turmeric Powder (Selam Haldar), and Fresh Dhana-Jeeru.
+- [Gujarati Shahi Undhiyu (Winter Special)](https://jp-masala.web.app/recipes/gujarati-shahi-undhiyu): Festive winter vegetable medley with Fresh Dhana-Jeeru Powder, Unjha Cumin (Jeeru), Whole Khada Masala, and JP Garam Masala.
+- [NH58 Dhaba-Style Dal Tadka](https://jp-masala.web.app/recipes/nh58-dhaba-style-dal-tadka): Smoky highway-style dal with JP Garam Masala, Teja Chilli Powder, Unjha Cumin, and Selam Turmeric Powder (retail and 5kg+ hotel/dhaba bulk supply).
+- [Rajwadi Kadak Masala Chai](https://jp-masala.web.app/recipes/rajwadi-kadak-masala-chai): Warming stovetop masala chai finished with weekly fresh-ground JP Special Chai Masala.
+- [Kathiyawadi Lasaniya Bateta Nu Shaak](https://jp-masala.web.app/recipes/kathiyawadi-lasaniya-bateta-nu-shaak): Garlic-potato curry with Kashmiri Chilli Powder, Guntur Reshampatti Chilli Powder, Selam Turmeric Powder (Selam Haldar), and Fresh Dhana-Jeeru (zero artificial dye).

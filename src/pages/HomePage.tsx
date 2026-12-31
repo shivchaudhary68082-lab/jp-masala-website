@@ -240,7 +240,7 @@ export function HomePage() {
           <Heading
             as="h2"
             eyebrow="Core Spices"
-            subtitle="A closer look at the pure chillies, turmeric, and whole seeds inside the JP Masala range."
+            subtitle={`A closer look at the pure chillies, turmeric, and whole seeds inside the ${SITE_INFO.brandName} range.`}
           >
             <span id="ingredients-heading">Ingredient Highlights</span>
           </Heading>
@@ -334,7 +334,7 @@ export function HomePage() {
             <Heading
               as="h2"
               eyebrow="Kitchen Journal"
-              subtitle="Cook authentic Gujarati favourites using pure JP Masala spices—linked straight to the spices used in each dish."
+              subtitle={`Cook authentic Gujarati favourites using pure ${SITE_INFO.brandName} spices—linked straight to the spices used in each dish.`}
             >
               <span id="recipes-heading">Gujarati Recipes</span>
             </Heading>
@@ -377,7 +377,7 @@ export function HomePage() {
               Supplying Hotels, Caterers & Kirana Retailers
             </h2>
             <p className="mt-4 max-w-[58ch] font-sans text-base leading-[1.65] text-brand-cream/85">
-              Reach out directly to JP Masala for bulk packs, current spice market rates, and recurring wholesale orders from Jalotra, Banaskantha.
+              Reach out directly to {SITE_INFO.brandName} for bulk packs, current spice market rates, and recurring wholesale orders from Jalotra, Banaskantha.
             </p>
           </div>
 

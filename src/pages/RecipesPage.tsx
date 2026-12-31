@@ -7,7 +7,12 @@ import { RecipeCard } from '../components/recipes/RecipeCard';
 import { Heading, Section } from '../components/ui';
 import { getRecipeCategories, RECIPES } from '../data/recipes';
 import { SITE_INFO } from '../data/site';
-import { buildBreadcrumbSchema, setJsonLd, updatePageSeo } from '../utils/seo';
+import {
+  buildBreadcrumbSchema,
+  buildRecipesGraphSchema,
+  setJsonLdSchemas,
+  updatePageSeo,
+} from '../utils/seo';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -31,18 +36,20 @@ export function RecipesPage() {
   useEffect(() => {
     updatePageSeo({
       title: `Gujarati Recipes — ${SITE_INFO.brandName} | Jalotra`,
-      description:
-        'Cook Kadak Masala Chai, Everyday Gujarati Dal Tadka, and Kathiyawadi Lasaniya Bateta Nu Shaak with pure JP Masala spices from Jalotra.',
+      description: `Cook Kathiyawadi Sev Tameta, Gujarati Shahi Undhiyu, NH58 Dhaba-Style Dal Tadka, Rajwadi Kadak Masala Chai, and Lasaniya Bateta with pure ${SITE_INFO.brandName} spices.`,
       path: '/recipes',
     });
 
-    return setJsonLd(
-      'breadcrumb',
-      buildBreadcrumbSchema([
-        { name: 'Home', path: '/' },
-        { name: 'Recipes', path: '/recipes' },
-      ])
-    );
+    return setJsonLdSchemas([
+      { id: 'recipes-graph', schema: buildRecipesGraphSchema(RECIPES) },
+      {
+        id: 'breadcrumb',
+        schema: buildBreadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Recipes', path: '/recipes' },
+        ]),
+      },
+    ]);
   }, []);
 
   useGSAP(
@@ -126,7 +133,7 @@ export function RecipesPage() {
             as="h1"
             tone="light"
             eyebrow="Kitchen Journal"
-            subtitle="Three authentic Gujarati dishes prepared with pure JP Masala spices—from warming masala chai to everyday dal and Kathiyawadi sabzi."
+            subtitle={`Five authentic Gujarati dishes prepared with pure ${SITE_INFO.brandName} spices—from Kathiyawadi classics and winter Undhiyu to NH58 dhaba dal tadka and Rajwadi kadak chai.`}
           >
             Recipes
           </Heading>

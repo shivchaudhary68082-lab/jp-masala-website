@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Check, MessageCircle } from 'lucide-react';
 import { ProductCard } from '../components/products/ProductCard';
-import { Button, Heading, PhotoPlaceholder, Section } from '../components/ui';
+import { Button, Heading, Section } from '../components/ui';
 import { getProductBySlug, type Product } from '../data/products';
 import { buildRecipeWhatsAppMessage, getRecipeBySlug } from '../data/recipes';
 import { buildWhatsAppEnquiryUrl, SITE_INFO } from '../data/site';
@@ -36,6 +36,7 @@ export function RecipeDetailPage() {
       description: recipe.description,
       path: `/recipes/${recipe.slug}`,
       type: 'article',
+      image: recipe.image,
     });
 
     return setJsonLdSchemas([
@@ -59,7 +60,9 @@ export function RecipeDetailPage() {
     .map((productSlug) => getProductBySlug(productSlug))
     .filter((product): product is Product => Boolean(product));
 
-  const whatsappUrl = buildWhatsAppEnquiryUrl(buildRecipeWhatsAppMessage(recipe.title));
+  const whatsappUrl = buildWhatsAppEnquiryUrl(
+    buildRecipeWhatsAppMessage(recipe.title, recipe.whatsappComboLabel)
+  );
 
   const toggleIngredient = (index: number) => {
     setCheckedItems((prev) => {
@@ -89,12 +92,15 @@ export function RecipeDetailPage() {
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
           <div className="lg:col-span-6">
-            <PhotoPlaceholder
-              label="[REAL DISH PHOTO PLACEHOLDER]"
-              caption={recipe.title}
-              tone="dark"
-              aspectClass="aspect-[4/3]"
-            />
+            <div className="w-full overflow-hidden rounded-xl border border-brand-border bg-brand-dark aspect-[4/3]">
+              <img
+                src={recipe.image}
+                alt={`${recipe.title} prepared with ${SITE_INFO.brandName} spices`}
+                loading="lazy"
+                decoding="async"
+                className="w-full aspect-[4/3] object-cover rounded-xl"
+              />
+            </div>
           </div>
 
           <div className="lg:col-span-6">
@@ -104,11 +110,14 @@ export function RecipeDetailPage() {
             <h1 className="mt-2 font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.12] text-brand-dark text-balance">
               {recipe.title}
             </h1>
+            <p className="mt-2 font-sans text-xs font-semibold tracking-[0.03em] text-brand-green">
+              {recipe.positioning}
+            </p>
             <p className="mt-4 max-w-[58ch] font-sans text-base leading-[1.65] text-brand-ink-muted">
               {recipe.description}
             </p>
 
-            <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-4 border-y border-brand-border py-5 sm:grid-cols-4 font-sans text-sm tabular-nums">
+            <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-4 border-y border-brand-border py-5 sm:grid-cols-4 font-sans text-sm tabular-nums">
               <div>
                 <dt className="text-xs font-medium text-brand-ink-muted">Prep</dt>
                 <dd className="mt-1 font-semibold text-brand-dark">{recipe.prepTime}</dd>
@@ -127,26 +136,44 @@ export function RecipeDetailPage() {
               </div>
             </dl>
 
-            <div className="mt-7">
-              {whatsappUrl ? (
-                <Button
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  variant="whatsapp"
-                  size="lg"
-                  fullWidth
-                  className="sm:w-auto"
-                >
-                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
-                  Order These Spices on WhatsApp
-                </Button>
-              ) : (
-                <Button to="/contact" variant="whatsapp" size="lg" fullWidth className="sm:w-auto">
-                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
-                  Enquire About These Spices
-                </Button>
-              )}
+            {/* Shop Spices Used in This Recipe */}
+            <div className="mt-6 rounded-xl border border-brand-border bg-brand-cream-soft p-4 sm:p-5">
+              <p className="font-sans text-xs font-semibold tracking-[0.05em] text-brand-red uppercase">
+                Shop Spices Used in This Recipe
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                {recipe.heroSpices.map((spice) => (
+                  <Link
+                    key={spice.label}
+                    to={spice.productSlug ? `/products/${spice.productSlug}` : '/products'}
+                    className="inline-flex items-center rounded-md border border-brand-border bg-brand-cream px-3 py-1.5 font-sans text-xs font-semibold text-brand-dark transition-colors duration-150 hover:border-brand-red hover:text-brand-red focus-visible:outline-2 focus-visible:outline-brand-red focus-visible:outline-offset-2"
+                  >
+                    {spice.label}
+                  </Link>
+                ))}
+              </div>
+
+              <div className="mt-4">
+                {whatsappUrl ? (
+                  <Button
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    variant="whatsapp"
+                    size="lg"
+                    fullWidth
+                    className="sm:w-auto"
+                  >
+                    <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                    Order These Spices on WhatsApp
+                  </Button>
+                ) : (
+                  <Button to="/contact" variant="whatsapp" size="lg" fullWidth className="sm:w-auto">
+                    <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                    Enquire About These Spices
+                  </Button>
+                )}
+              </div>
             </div>
           </div>
         </div>
@@ -231,15 +258,15 @@ export function RecipeDetailPage() {
         </div>
       </Section>
 
-      {/* JP Masala Spices Used in This Dish */}
+      {/* JP Masala Jalotra Spices Used in This Dish */}
       <Section surface="cream" spacing="default" aria-labelledby="spices-used-heading">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <Heading
             as="h2"
-            eyebrow="Direct from JP Masala"
+            eyebrow={`Direct from ${SITE_INFO.brandName}`}
             subtitle="Pure spices referenced in this recipe, linked straight to their detail pages and fresh mill rates."
           >
-            <span id="spices-used-heading">JP Masala Spices Used in This Dish</span>
+            <span id="spices-used-heading">{SITE_INFO.brandName} Spices Used in This Dish</span>
           </Heading>
 
           {whatsappUrl ? (
@@ -251,7 +278,7 @@ export function RecipeDetailPage() {
               className="w-full sm:w-auto shrink-0"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              Order All on WhatsApp
+              Order These Spices on WhatsApp
             </Button>
           ) : (
             <Button to="/contact" variant="whatsapp" className="w-full sm:w-auto shrink-0">

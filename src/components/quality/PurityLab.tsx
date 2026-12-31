@@ -7,6 +7,7 @@ import {
   type PuritySpiceId,
   type PurityTestMode,
 } from '../../data/purityLab';
+import { SITE_INFO } from '../../data/site';
 
 gsap.registerPlugin(useGSAP);
 
@@ -234,7 +235,7 @@ export function PurityLab() {
           Test Purity in a Glass of Water
         </h2>
         <p className="mt-4 max-w-[60ch] mx-auto font-sans text-sm sm:text-base leading-[1.65] text-brand-cream-muted">
-          Select Chilli, Turmeric, or Cumin below to see how pure JP Masala behaves in water versus adulterated spices (based on standard home water tests).
+          Select Chilli, Turmeric, or Cumin below to see how pure {SITE_INFO.brandName} behaves in water versus adulterated spices (based on standard home water tests).
         </p>
       </div>
 
@@ -283,7 +284,7 @@ export function PurityLab() {
                 role="img"
                 aria-label={
                   activeOutcome
-                    ? `${activeSpice.labelEn} ${testMode === 'pure' ? 'pure JP Masala' : 'adulterated spice'} water test glass showing ${activeOutcome.titleEn}`
+                    ? `${activeSpice.labelEn} ${testMode === 'pure' ? `pure ${SITE_INFO.brandName}` : 'adulterated spice'} water test glass showing ${activeOutcome.titleEn}`
                     : `Clear glass of water ready to test ${activeSpice.labelEn}`
                 }
                 className="block h-auto w-full overflow-visible"
@@ -543,7 +544,7 @@ export function PurityLab() {
                 <>
                   <span aria-hidden="true" className="mx-2">·</span>
                   <span className={testMode === 'pure' ? 'text-brand-gold font-semibold' : 'text-[#ff8a80] font-semibold'}>
-                    {testMode === 'pure' ? 'Pure JP Masala' : 'Adulterated Sample'}
+                    {testMode === 'pure' ? `Pure ${SITE_INFO.brandName}` : 'Adulterated Sample'}
                   </span>
                 </>
               ) : (
@@ -573,7 +574,7 @@ export function PurityLab() {
               >
                 <Check className="h-5 w-5 shrink-0 text-brand-gold" aria-hidden="true" />
                 <span>
-                  Pure JP Masala Test (<span lang="gu">શુદ્ધ JP Masala</span>)
+                  Pure {SITE_INFO.brandName} Test (<span lang="gu">શુદ્ધ {SITE_INFO.brandNameGu}</span>)
                 </span>
               </button>
 
@@ -650,7 +651,7 @@ export function PurityLab() {
             </div>
 
             <p className="font-sans text-xs leading-relaxed text-brand-cream-muted text-center md:text-left">
-              Try this same simple water test at home with any JP Masala pack.
+              Try this same simple water test at home with any {SITE_INFO.brandName} pack.
             </p>
           </div>
         </div>

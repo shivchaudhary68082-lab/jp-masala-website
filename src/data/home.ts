@@ -11,7 +11,7 @@ export interface IngredientHighlight {
 }
 
 /**
- * Factual culinary highlights for real spices sold by JP Masala.
+ * Factual culinary highlights for real spices sold by JP Masala Jalotra.
  * Strictly zero health claims, awards, or unverified sourcing dates.
  */
 export const INGREDIENT_HIGHLIGHTS: IngredientHighlight[] = [
@@ -36,12 +36,12 @@ export const INGREDIENT_HIGHLIGHTS: IngredientHighlight[] = [
     accentClass: 'bg-brand-red/85',
   },
   {
-    id: 'salem-turmeric',
+    id: 'selam-turmeric',
     index: '03',
-    title: 'Salem Turmeric',
+    title: 'JP Selam Haldar',
     spiceType: 'Ground Spices & Blends',
     culinaryNote:
-      'Pure ground Salem haldi used daily across dal, shaak, khichdi, marinades, pickles, and warm turmeric milk.',
+      'Pure ground Selam turmeric powder (Selam Haldar) used daily across dal, shaak, khichdi, marinades, pickles, and warm turmeric milk.',
     to: '/products/pure-salem-turmeric-powder',
     accentClass: 'bg-brand-gold',
   },

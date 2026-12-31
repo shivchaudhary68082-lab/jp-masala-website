@@ -1,3 +1,7 @@
+import { SITE_CONFIG } from '../config/siteConfig';
+
+export { SITE_CONFIG };
+
 export interface RouteDefinition {
   path: string;
   label: string;
@@ -7,14 +11,16 @@ export interface RouteDefinition {
   showInFooter?: boolean;
 }
 
-const DEFAULT_WHATSAPP_NUMBER = '919512973027';
 const rawWhatsAppNumber = (import.meta.env.VITE_WHATSAPP_NUMBER ?? '').toString().trim();
-const normalizedWhatsAppDigits = (rawWhatsAppNumber || DEFAULT_WHATSAPP_NUMBER).replace(/\D/g, '');
+const normalizedWhatsAppDigits = (rawWhatsAppNumber || SITE_CONFIG.WHATSAPP_NUMBER).replace(/\D/g, '');
 
 export const WHATSAPP_NUMBER = normalizedWhatsAppDigits;
-export const DEFAULT_WHATSAPP_MESSAGE = 'Hello JP Masala, I want to know about your products.';
+export const DEFAULT_WHATSAPP_MESSAGE = `Hello ${SITE_CONFIG.BRAND_NAME}, I want to know about your products.`;
 
 export function formatWhatsAppDisplay(digits: string): string {
+  if (digits === SITE_CONFIG.WHATSAPP_NUMBER) {
+    return SITE_CONFIG.PHONE_DISPLAY;
+  }
   if (digits.length === 12 && digits.startsWith('91')) {
     return `+91 ${digits.slice(2, 7)} ${digits.slice(7)}`;
   }
@@ -33,26 +39,24 @@ export const DIRECT_MILL_RATE_NOTE =
   "Direct mill-fresh rates based on current Guntur & Unjha mandi prices — message on WhatsApp for today's retail & 5kg+ wholesale rate list.";
 
 export const SITE_INFO = {
-  brandName: 'JP Masala',
-  categoryLabel: 'Pure Indian Spices',
-  locationShort: 'Jalotra, Banaskantha, Gujarat',
-  address:
-    'Beside Sawan Hotel, Abu–Ambaji Highway (NH58), Jalotra, Vadgam, Banaskantha, Gujarat 385001',
-  addressGujarati:
-    'સાવન હોટેલની બાજુમાં, અબુ–અંબાજી હાઇવે (NH58), જલોતરા, વડગામ, બનાસકાંઠા, ગુજરાત 385001',
+  brandName: SITE_CONFIG.BRAND_NAME,
+  brandNameGu: SITE_CONFIG.BRAND_NAME_GU,
+  siteUrl: SITE_CONFIG.SITE_URL,
+  categoryLabel: SITE_CONFIG.CATEGORY_LABEL,
+  locationShort: SITE_CONFIG.LOCATION_SHORT,
+  address: SITE_CONFIG.ADDRESS,
+  addressGujarati: SITE_CONFIG.ADDRESS_GU,
   whatsappNumber: formatWhatsAppDisplay(WHATSAPP_NUMBER),
   phoneNumber: formatWhatsAppDisplay(WHATSAPP_NUMBER),
   phoneHref: WHATSAPP_NUMBER ? `tel:+${WHATSAPP_NUMBER}` : null,
-  email: 'jpmasalajalotra@gmail.com',
-  emailHref: 'mailto:jpmasalajalotra@gmail.com',
-  googleMapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=JP+Masala+Beside+Sawan+Hotel+NH58+Jalotra+Banaskantha+Gujarat+385001',
-  googleMapsEmbedUrl:
-    'https://maps.google.com/maps?q=JP+Masala,+Beside+Sawan+Hotel,+NH58,+Jalotra,+Vadgam,+Banaskantha,+Gujarat+385001&t=&z=15&ie=UTF8&iwloc=&output=embed',
+  email: SITE_CONFIG.EMAIL,
+  emailHref: `mailto:${SITE_CONFIG.EMAIL}`,
+  googleMapsUrl: SITE_CONFIG.MAPS_URL,
+  googleMapsEmbedUrl: SITE_CONFIG.GOOGLE_MAPS_EMBED_URL,
   // Add FSSAI registration number here once received
   fssaiNumber: '',
-  businessHours: 'Open Daily (Including Sundays) · 8:00 AM – 8:00 PM',
-  foundingYear: 'November 2024',
+  businessHours: SITE_CONFIG.HOURS,
+  foundingYear: SITE_CONFIG.FOUNDED,
 } as const;
 
 export const SITE_ROUTES: RouteDefinition[] = [
@@ -60,7 +64,7 @@ export const SITE_ROUTES: RouteDefinition[] = [
     path: '/',
     label: 'Home',
     testPath: '/',
-    description: 'JP Masala home page with responsive video hero and featured spices.',
+    description: `${SITE_CONFIG.BRAND_NAME} home page with responsive video hero and featured spices.`,
     showInHeader: true,
     showInFooter: true,
   },
@@ -84,7 +88,7 @@ export const SITE_ROUTES: RouteDefinition[] = [
     path: '/our-story',
     label: 'Our Story',
     testPath: '/our-story',
-    description: '3-act brand story starting November 2024 on NH58, Jalotra.',
+    description: `3-act brand story starting ${SITE_CONFIG.FOUNDED} on NH58, Jalotra.`,
     showInHeader: true,
     showInFooter: true,
   },
@@ -100,15 +104,15 @@ export const SITE_ROUTES: RouteDefinition[] = [
     path: '/recipes',
     label: 'Recipes',
     testPath: '/recipes',
-    description: 'Three authentic Gujarati recipes featuring JP Masala spices.',
+    description: `Five authentic Gujarati recipes featuring ${SITE_CONFIG.BRAND_NAME} spices.`,
     showInHeader: true,
     showInFooter: true,
   },
   {
     path: '/recipes/:slug',
     label: 'Recipe Detail',
-    testPath: '/recipes/kadak-gujarati-masala-chai',
-    description: 'Dynamic recipe detail page linking to matching JP Masala products.',
+    testPath: '/recipes/rajwadi-kadak-masala-chai',
+    description: `Dynamic recipe detail page linking to matching ${SITE_CONFIG.BRAND_NAME} products.`,
     showInHeader: false,
     showInFooter: false,
   },

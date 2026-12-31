@@ -20,7 +20,7 @@ interface BulkSpiceItem {
 const FAMILY_ANNUAL_SPICES: FamilySpiceEstimate[] = [
   { id: 'reshampatti', name: 'Guntur Reshampatti Chilli Powder', gramsPerMemberPerYear: 750 },
   { id: 'teja', name: 'Guntur Teja Spicy Chilli Powder', gramsPerMemberPerYear: 250 },
-  { id: 'turmeric', name: 'Pure Salem Turmeric Powder', gramsPerMemberPerYear: 375 },
+  { id: 'turmeric', name: 'JP Selam Haldar (Selam Turmeric Powder)', gramsPerMemberPerYear: 375 },
   { id: 'dhana-jeeru', name: 'Fresh Dhana-Jeeru Powder', gramsPerMemberPerYear: 750 },
   { id: 'cumin', name: 'Unjha Whole Cumin Seeds', gramsPerMemberPerYear: 250 },
   { id: 'garam-masala', name: 'Special Garam Masala', gramsPerMemberPerYear: 100 },
@@ -30,7 +30,7 @@ const BULK_WHOLESALE_SPICES: BulkSpiceItem[] = [
   { id: 'reshampatti', name: 'Guntur Reshampatti Chilli Powder', defaultKg: 5 },
   { id: 'teja', name: 'Guntur Teja Spicy Chilli Powder', defaultKg: 0 },
   { id: 'kashmiri', name: 'Kashmiri Red Chilli Powder', defaultKg: 0 },
-  { id: 'turmeric', name: 'Pure Salem Turmeric Powder', defaultKg: 5 },
+  { id: 'turmeric', name: 'JP Selam Haldar (Selam Turmeric Powder)', defaultKg: 5 },
   { id: 'dhana-jeeru', name: 'Fresh Dhana-Jeeru Powder', defaultKg: 5 },
   { id: 'cumin', name: 'Unjha Whole Cumin Seeds', defaultKg: 0 },
   { id: 'coriander', name: 'Whole Coriander Seeds', defaultKg: 0 },

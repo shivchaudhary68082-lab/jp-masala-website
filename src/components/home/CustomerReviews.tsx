@@ -18,7 +18,7 @@ export function CustomerReviews() {
             What Our Customers Say • <span lang="gu">ગ્રાહકોનો વિશ્વાસ</span>
           </h2>
           <p className="mt-4 max-w-[62ch] font-sans text-sm sm:text-base leading-[1.65] text-brand-ink-muted">
-            Real feedback shared by home kitchens and wholesale buyers on our JP Masala Google Business Profile.
+            Real feedback shared by home kitchens and wholesale buyers on our {SITE_INFO.brandName} Google Business Profile.
           </p>
         </div>
       </div>

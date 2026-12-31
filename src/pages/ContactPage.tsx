@@ -60,8 +60,7 @@ export function ContactPage() {
   useEffect(() => {
     updatePageSeo({
       title: `Contact ${SITE_INFO.brandName} — NH58 Jalotra, Palanpur, Banaskantha`,
-      description:
-        'Visit JP Masala beside Sawan Hotel, NH58, Jalotra, Palanpur. Open daily including Sundays, 8:00 AM – 8:00 PM. Call or WhatsApp +91 95129 73027.',
+      description: `Visit ${SITE_INFO.brandName} beside Sawan Hotel, NH58, Jalotra, Palanpur. ${SITE_INFO.businessHours}. Call or WhatsApp ${SITE_INFO.phoneNumber}.`,
       path: '/contact',
     });
 
@@ -130,14 +129,14 @@ export function ContactPage() {
             eyebrow="Get in touch"
             subtitle={`Visit our store and mill on NH58 in Jalotra or message ${SITE_INFO.brandName} directly on WhatsApp.`}
           >
-            Contact JP Masala
+            Contact {SITE_INFO.brandName}
           </Heading>
         </div>
       </Section>
 
       {/* 2-Column Contact Details + Live Map & 4-Pill Quick Order/Query Form */}
-      <Section surface="cream" spacing="default" bordered>
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+      <Section surface="cream" spacing="default" bordered className="pb-28 sm:pb-28 lg:pb-32">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12 lg:pr-28 xl:pr-24">
           {/* Left / Top: Verified Business Details & Live Embedded Google Map */}
           <div className="lg:col-span-6 space-y-6">
             <dl className="divide-y divide-brand-border border-y border-brand-border font-sans text-sm">
@@ -211,7 +210,7 @@ export function ContactPage() {
               </a>
 
               <iframe
-                title="JP Masala Location Map — Beside Sawan Hotel, NH58, Jalotra, Vadgam, Banaskantha, Gujarat 385001"
+                title={`${SITE_INFO.brandName} Location Map — ${SITE_INFO.address}`}
                 src={SITE_INFO.googleMapsEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

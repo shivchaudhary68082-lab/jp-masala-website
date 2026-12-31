@@ -43,7 +43,7 @@ export const MASALA_GUIDE_DISHES: MasalaGuideEntry[] = [
       'akhu-jeeru-whole-cumin-seeds',
       'guntur-reshampatti-chilli-powder',
     ],
-    tip: 'Simmer dal with Salem Haldi and Dhana-Jeeru, then finish with a ghee tadka of Akhu Jeeru and Reshampatti chilli.',
+    tip: 'Simmer dal with Selam Haldar and Dhana-Jeeru, then finish with a ghee tadka of Akhu Jeeru and Reshampatti chilli.',
   },
   {
     id: 'pav-bhaji',
@@ -125,7 +125,7 @@ export const MASALA_GUIDE_DISHES: MasalaGuideEntry[] = [
       'guntur-reshampatti-chilli-powder',
       'akhu-jeeru-whole-cumin-seeds',
     ],
-    tip: 'Use a gentle pinch of pure Salem turmeric in the batter for warm golden colour without bitterness.',
+    tip: 'Use a gentle pinch of pure Selam turmeric in the batter for warm golden colour without bitterness.',
   },
   {
     id: 'undhiyu',
@@ -325,7 +325,7 @@ export const MASALA_GUIDE_DISHES: MasalaGuideEntry[] = [
     dishName: 'Haldi Doodh (Turmeric Milk)',
     keywords: ['haldi doodh', 'haldi milk', 'turmeric milk', 'golden milk', 'ukalo'],
     productSlugs: ['pure-salem-turmeric-powder'],
-    tip: 'Whisk a small pinch of Pure Salem Turmeric into gently simmered milk for clean colour and earthy warmth.',
+    tip: 'Whisk a small pinch of JP Selam Haldar (Selam Turmeric Powder) into gently simmered milk for clean colour and earthy warmth.',
   },
   {
     id: 'nasta-chaat',

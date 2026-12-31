@@ -7,7 +7,7 @@ export interface CustomerReviewItem {
 }
 
 /**
- * Real verified Google Business Profile reviews for JP Masala.
+ * Real verified Google Business Profile reviews for JP Masala Jalotra.
  * Lightly tidied for clean spelling while preserving exact names and real feedback.
  */
 export const CUSTOMER_REVIEWS: CustomerReviewItem[] = [

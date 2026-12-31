@@ -24,7 +24,7 @@ export function NotFoundPage() {
           eyebrow="Page not found"
           subtitle={
             <>
-              No JP Masala page exists at <span className="font-mono text-sm text-brand-dark">{pathname}</span>. Check the address or return home to continue exploring.
+              No {SITE_INFO.brandName} page exists at <span className="font-mono text-sm text-brand-dark">{pathname}</span>. Check the address or return home to continue exploring.
             </>
           }
         >

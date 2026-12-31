@@ -15,6 +15,9 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-6">
             <p className="font-serif text-2xl font-bold text-brand-cream">{SITE_INFO.brandName}</p>
+            <p lang="gu" className="mt-1 font-sans text-xs font-medium text-brand-gold/90">
+              {SITE_INFO.brandNameGu}
+            </p>
             <p className="mt-3 max-w-md font-sans text-sm leading-relaxed text-brand-cream-muted">
               {SITE_INFO.categoryLabel}. {SITE_INFO.address}
             </p>
@@ -118,7 +121,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col gap-2 border-t border-brand-border-dark pt-6 font-sans text-xs text-brand-cream-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>{SITE_INFO.brandName} · {SITE_INFO.locationShort}</p>
+          <p>© {new Date().getFullYear()} {SITE_INFO.brandName} · {SITE_INFO.locationShort}</p>
           <p>
             <Link to="/privacy" className="hover:text-brand-gold underline underline-offset-4 transition-colors duration-150">
               Privacy Policy

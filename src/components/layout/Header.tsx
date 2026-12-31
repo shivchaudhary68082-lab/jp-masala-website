@@ -67,17 +67,17 @@ export function Header() {
             : 'bg-brand-dark border-b border-brand-border-dark text-brand-cream',
         ].join(' ')}
       >
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           {/* Logo slot */}
           <Link
             to="/"
-            className="font-serif text-xl sm:text-2xl font-bold tracking-[-0.01em] text-brand-cream whitespace-nowrap shrink-0 hover:text-brand-gold transition-colors duration-150 focus-visible:outline-brand-gold"
+            className="font-serif text-lg sm:text-xl xl:text-2xl font-bold tracking-[-0.01em] text-brand-cream whitespace-nowrap shrink-0 hover:text-brand-gold transition-colors duration-150 focus-visible:outline-brand-gold"
           >
             {SITE_INFO.brandName}
           </Link>
 
           {/* Desktop navigation: 7 concise links */}
-          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6 xl:gap-7">
+          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-4 xl:gap-6">
             {HEADER_NAV_ROUTES.map((route) => (
               <NavLink
                 key={route.path}
@@ -176,7 +176,7 @@ export function Header() {
                 </Button>
               ) : (
                 <Button to="/contact" onClick={() => setMenuOpen(false)} variant="gold" size="lg" fullWidth>
-                  Contact JP Masala
+                  Contact {SITE_INFO.brandName}
                 </Button>
               )}
 

@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://jpmasala.in/sitemap.xml
+Sitemap: https://jp-masala.web.app/sitemap.xml

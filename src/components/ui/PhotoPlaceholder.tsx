@@ -7,7 +7,7 @@ export interface PhotoPlaceholderProps {
 }
 
 /**
- * Consistent JP Masala editorial photo placeholder frame.
+ * Consistent JP Masala Jalotra editorial photo placeholder frame.
  * Used across Brand Story, Quality Process, and Recipes until real photos are uploaded.
  */
 export function PhotoPlaceholder({

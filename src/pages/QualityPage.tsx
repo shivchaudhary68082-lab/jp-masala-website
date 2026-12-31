@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { ArrowRight } from 'lucide-react';
-import { Button, PhotoPlaceholder, Section } from '../components/ui';
+import { Button, Section } from '../components/ui';
 import { PurityLab } from '../components/quality/PurityLab';
 import { SITE_INFO } from '../data/site';
 import { QUALITY_INTRO, QUALITY_STEPS } from '../data/story';
@@ -120,10 +120,10 @@ export function QualityPage() {
             Quick Purity Facts
           </p>
           <h2 id="quick-purity-facts-heading" className="mt-1.5 font-serif text-xl sm:text-2xl font-semibold text-brand-dark">
-            How does JP Masala ensure spice purity and freshness?
+            How does {SITE_INFO.brandName} ensure spice purity and freshness?
           </h2>
           <p className="mt-3 font-sans text-sm sm:text-base leading-[1.7] text-brand-dark/90">
-            At JP Masala on NH58 in Jalotra, Banaskantha, our founder personally hand-selects Grade-A whole spices, naturally sun-dries and cleans each variety separately, and grinds small batches every week in a blower-assisted cyclone mill. With zero artificial colours or fillers, spices are sealed in transparent-window zip-lock pouches to lock in aroma.
+            At {SITE_INFO.brandName} on NH58 in Jalotra, Banaskantha, our founder personally hand-selects Grade-A whole spices, naturally sun-dries and cleans each variety separately, and grinds small batches every week in a blower-assisted cyclone mill. With zero artificial colours or fillers, spices are sealed in transparent-window zip-lock pouches to lock in aroma.
           </p>
         </aside>
       </Section>
@@ -131,7 +131,7 @@ export function QualityPage() {
       {/* 5-Step Process */}
       <Section surface="cream" spacing="default" bordered aria-labelledby="process-steps-heading">
         <div className="sr-only">
-          <h2 id="process-steps-heading">Five Real JP Masala Process Steps</h2>
+          <h2 id="process-steps-heading">Five Real {SITE_INFO.brandName} Process Steps</h2>
         </div>
 
         <ol className="divide-y divide-brand-border">
@@ -169,12 +169,15 @@ export function QualityPage() {
                     reverseDesktop ? 'lg:order-1' : 'lg:order-2',
                   ].join(' ')}
                 >
-                  <PhotoPlaceholder
-                    label={step.photoLabel}
-                    caption={`Step ${step.numeral}: ${step.title}`}
-                    tone="dark"
-                    aspectClass="aspect-[4/3]"
-                  />
+                  <div className="aspect-[4/3] w-full overflow-hidden rounded-xl border border-[#C59B5F]/55 bg-brand-dark shadow-sm">
+                    <img
+                      src={step.photoSrc}
+                      alt={step.photoAlt}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover rounded-xl"
+                    />
+                  </div>
                 </div>
               </li>
             );
@@ -197,7 +200,7 @@ export function QualityPage() {
             Pure Spices Only — Honest Standards
           </h2>
           <p className="mt-3 font-sans text-base leading-relaxed text-brand-ink-muted">
-            JP Masala sells pure Indian spices only (ground powders, blends, and whole seeds — never dry fruits). We publish no unverified lab certificates, awards, or medicinal claims.
+            {SITE_INFO.brandName} sells pure Indian spices only (ground powders, blends, and whole seeds — never dry fruits). We publish no unverified lab certificates, awards, or medicinal claims.
           </p>
           <dl
             className={[
@@ -235,7 +238,7 @@ export function QualityPage() {
               Ready to Explore Retail Packs or Bulk Supply?
             </h2>
             <p className="mt-4 max-w-[58ch] font-sans text-base leading-[1.65] text-brand-cream/85">
-              Browse all 9 real JP Masala spices or message us for hotel, catering, and kirana wholesale packing.
+              Browse all 9 real {SITE_INFO.brandName} spices or message us for hotel, catering, and kirana wholesale packing.
             </p>
           </div>
 

@@ -1,7 +1,8 @@
-import defaultOgPoster from '../../poster.jpg.jpg';
+import { SITE_CONFIG } from '../config/siteConfig';
 import type { Product } from '../data/products';
 import type { Recipe } from '../data/recipes';
-import { SITE_INFO } from '../data/site';
+
+const DEFAULT_OG_IMAGE_PATH = '/og-image.jpg';
 
 export interface PageSeoOptions {
   title: string;
@@ -11,19 +12,15 @@ export interface PageSeoOptions {
   image?: string;
 }
 
-const DEFAULT_SITE_URL = 'https://jpmasala.in';
 const DEFAULT_DESCRIPTION =
-  'Pure spices & masala shop in Jalotra, Palanpur (NH58). Freshly ground chillies, turmeric & blends. Open daily including Sundays, 8 AM – 8 PM.';
+  'JP Masala Jalotra — pure spices & masala shop on NH58 (Abu-Ambaji Highway), Jalotra, Palanpur. Freshly ground chillies, turmeric & blends. Daily 8 AM – 8 PM.';
 
 export function getSiteBaseUrl(): string {
   const envUrl = (import.meta.env.VITE_SITE_URL ?? '').toString().trim();
   if (envUrl) {
     return envUrl.replace(/\/+$/, '');
   }
-  if (typeof window !== 'undefined' && window.location?.origin) {
-    return window.location.origin.replace(/\/+$/, '');
-  }
-  return DEFAULT_SITE_URL;
+  return SITE_CONFIG.SITE_URL;
 }
 
 export function buildCanonicalUrl(path?: string): string {
@@ -86,15 +83,14 @@ export function updatePageSeo({
 
   const safeDescription = description.trim() || DEFAULT_DESCRIPTION;
   const canonicalUrl = buildCanonicalUrl(path);
-  // Uses existing bundled hero poster as runtime fallback OG image; add /public/og-image.jpg for static crawlers if desired.
-  const ogImageUrl = resolveAbsoluteUrl(image || defaultOgPoster);
+  const ogImageUrl = resolveAbsoluteUrl(image || DEFAULT_OG_IMAGE_PATH);
 
   document.title = title;
   setCanonicalLink(canonicalUrl);
 
   setMetaTag('meta[name="description"]', 'name', 'description', safeDescription);
 
-  setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', SITE_INFO.brandName);
+  setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', SITE_CONFIG.BRAND_NAME);
   setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
   setMetaTag('meta[property="og:description"]', 'property', 'og:description', safeDescription);
   setMetaTag('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
@@ -211,54 +207,38 @@ function toIsoDuration(label: string): string | undefined {
 }
 
 /**
- * Organization & LocalBusiness JSON-LD using strictly verified JP Masala details.
+ * Organization, LocalBusiness & GroceryStore JSON-LD using strictly verified JP Masala Jalotra details.
  * Zero invented ratings or reviews.
  */
 export function buildLocalBusinessSchema(): Record<string, unknown> {
-  const baseUrl = getSiteBaseUrl();
-
   return {
     '@context': 'https://schema.org',
-    '@type': ['Organization', 'LocalBusiness'],
-    name: SITE_INFO.brandName,
-    url: `${baseUrl}/`,
-    image: resolveAbsoluteUrl(defaultOgPoster),
+    '@type': ['Organization', 'LocalBusiness', 'GroceryStore'],
+    '@id': SITE_CONFIG.SITE_URL,
+    name: SITE_CONFIG.BRAND_NAME,
+    alternateName: [...SITE_CONFIG.ALTERNATE_NAMES],
+    url: SITE_CONFIG.SITE_URL,
+    image: resolveAbsoluteUrl(DEFAULT_OG_IMAGE_PATH),
+    foundingDate: SITE_CONFIG.FOUNDING_DATE_ISO,
     description:
-      'Pure Indian spices brand on NH58 (Palanpur–Ambaji Highway), Jalotra, Banaskantha, Gujarat. Hand-selected Grade-A whole spices ground fresh every week.',
-    telephone: '+91-95129-73027',
-    email: SITE_INFO.email,
-    hasMap: SITE_INFO.googleMapsUrl,
+      'JP Masala Jalotra is an independent pure Indian spices retail and 5kg+ wholesale shop beside Sawan Hotel on NH58 (Abu-Ambaji Highway), Jalotra, Vadgam, Banaskantha, Gujarat 385001.',
+    telephone: SITE_CONFIG.TELEPHONE_SCHEMA,
+    email: SITE_CONFIG.EMAIL,
+    hasMap: SITE_CONFIG.MAPS_URL,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Beside Sawan Hotel, Abu–Ambaji Highway (NH58), Jalotra, Vadgam',
+      streetAddress: 'Beside Sawan Hotel, Abu-Ambaji Highway (NH58), Jalotra, Vadgam',
       addressLocality: 'Jalotra',
       addressRegion: 'Gujarat',
       postalCode: '385001',
       addressCountry: 'IN',
     },
-    areaServed: [
-      'Jalotra',
-      'Palanpur',
-      'Vadgam',
-      'Ambaji',
-      'Danta',
-      'Chhapi',
-      'Kheralu',
-      'Satlasana',
-      'Chitrasani',
-      'Gola',
-      'Malan',
-      'Moriya',
-      'Dhandha',
-      'Virampur',
-      'Sardarpura',
-      'Vansol',
-      'Chansol',
-      'Saklana',
-      'Sisrana',
-      'Ghodiyal',
-      'Banaskantha',
-    ],
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: SITE_CONFIG.GEO.latitude,
+      longitude: SITE_CONFIG.GEO.longitude,
+    },
+    areaServed: [...SITE_CONFIG.AREA_SERVED],
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
@@ -279,14 +259,14 @@ export function buildLocalBusinessSchema(): Record<string, unknown> {
 }
 
 /**
- * Product JSON-LD using real JP Masala catalog data.
+ * Product JSON-LD using real JP Masala Jalotra catalog data.
  * Omits fake ratings, reviews, price, priceCurrency, and offers (rates follow current Guntur & Unjha mandi prices).
  */
 export function buildProductSchema(product: Product): Record<string, unknown> {
   const canonicalUrl = buildCanonicalUrl(`/products/${product.slug}`);
   const primaryImage = product.images[0]?.src
     ? resolveAbsoluteUrl(product.images[0].src)
-    : resolveAbsoluteUrl(defaultOgPoster);
+    : resolveAbsoluteUrl(DEFAULT_OG_IMAGE_PATH);
 
   return {
     '@context': 'https://schema.org',
@@ -296,28 +276,38 @@ export function buildProductSchema(product: Product): Record<string, unknown> {
     category: product.category,
     brand: {
       '@type': 'Brand',
-      name: SITE_INFO.brandName,
+      name: SITE_CONFIG.BRAND_NAME,
+    },
+    seller: {
+      '@type': 'Organization',
+      name: SITE_CONFIG.BRAND_NAME,
     },
     url: canonicalUrl,
     image: primaryImage,
   };
 }
 
-/**
- * Recipe JSON-LD using real Gujarati recipe instructions from JP Masala.
- */
-export function buildRecipeSchema(recipe: Recipe): Record<string, unknown> {
+function buildRecipeNode(recipe: Recipe): Record<string, unknown> {
   const canonicalUrl = buildCanonicalUrl(`/recipes/${recipe.slug}`);
   const prepTime = toIsoDuration(recipe.prepTime);
   const cookTime = toIsoDuration(recipe.cookTime);
+  const imagePath = recipe.image.startsWith('/') ? recipe.image : `/${recipe.image}`;
 
   return {
-    '@context': 'https://schema.org',
     '@type': 'Recipe',
     name: recipe.title,
     description: recipe.description,
+    image: `${SITE_CONFIG.SITE_URL}${imagePath}`,
     recipeCategory: recipe.category,
     recipeCuisine: 'Gujarati',
+    keywords: [
+      SITE_CONFIG.BRAND_NAME,
+      'Gujarati recipe',
+      'Selam Haldar',
+      'Salem Turmeric',
+      'pure Indian spices',
+      ...recipe.heroSpices.map((spice) => spice.label),
+    ].join(', '),
     ...(prepTime ? { prepTime } : {}),
     ...(cookTime ? { cookTime } : {}),
     recipeYield: recipe.servings,
@@ -329,9 +319,29 @@ export function buildRecipeSchema(recipe: Recipe): Record<string, unknown> {
     })),
     author: {
       '@type': 'Organization',
-      name: SITE_INFO.brandName,
+      name: SITE_CONFIG.BRAND_NAME,
     },
     url: canonicalUrl,
-    image: resolveAbsoluteUrl(defaultOgPoster),
   };
 }
+
+/**
+ * Single Recipe JSON-LD using real Gujarati recipe instructions from JP Masala Jalotra.
+ */
+export function buildRecipeSchema(recipe: Recipe): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    ...buildRecipeNode(recipe),
+  };
+}
+
+/**
+ * Schema.org @graph containing all JP Masala Jalotra Recipe entries for /recipes.
+ */
+export function buildRecipesGraphSchema(recipes: Recipe[]): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': recipes.map((recipe) => buildRecipeNode(recipe)),
+  };
+}
+

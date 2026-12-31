@@ -8,8 +8,7 @@ export function PrivacyPage() {
   useEffect(() => {
     updatePageSeo({
       title: `Privacy Policy — ${SITE_INFO.brandName} | Jalotra`,
-      description:
-        'Plain-English privacy policy for JP Masala in Jalotra, Banaskantha. No backend database and no server storage of website form submissions.',
+      description: `Plain-English privacy policy for ${SITE_INFO.brandName} in Jalotra, Banaskantha. No backend database and no server storage of website form submissions.`,
       path: '/privacy',
     });
   }, []);
@@ -36,7 +35,7 @@ export function PrivacyPage() {
               No Backend Database or Server Form Storage
             </h2>
             <p className="mt-3">
-              The JP Masala website is a static information and product catalog site with <strong>no backend database</strong>. When you fill out the Wholesale Enquiry Form or Contact Form, your name, phone number, business details, and message are <strong>not</strong> sent to or stored on any JP Masala web server.
+              The {SITE_INFO.brandName} website is a static information and product catalog site with <strong>no backend database</strong>. When you fill out the Wholesale Enquiry Form or Contact Form, your name, phone number, business details, and message are <strong>not</strong> sent to or stored on any {SITE_INFO.brandName} web server.
             </p>
           </section>
 
@@ -108,7 +107,7 @@ export function PrivacyPage() {
               Back to Home
             </Button>
             <Button to="/contact" variant="primary">
-              Contact JP Masala
+              Contact {SITE_INFO.brandName}
             </Button>
           </div>
         </div>

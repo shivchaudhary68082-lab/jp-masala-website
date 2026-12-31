@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ImageOff } from 'lucide-react';
 import type { ProductImage } from '../../data/products';
+import { SITE_INFO } from '../../data/site';
 import { ProductPhotoPlaceholder } from './ProductPhotoPlaceholder';
 
 export interface ProductImageGalleryProps {
@@ -39,7 +40,7 @@ export function ProductImageGallery({ productName, images }: ProductImageGallery
       id: `${label}-${index}`,
       label,
       src: image?.src,
-      alt: image?.alt || `JP Masala Pure ${productName} (${label}) — Jalotra, Palanpur`,
+      alt: image?.alt || `${SITE_INFO.brandName} Pure ${productName} (${label}) — Jalotra, Palanpur`,
     };
   });
 

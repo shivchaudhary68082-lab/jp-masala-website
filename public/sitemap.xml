@@ -2,107 +2,117 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Static pages -->
   <url>
-    <loc>https://jpmasala.in/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/wholesale</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/wholesale</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/quality</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/quality</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/our-story</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/our-story</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/recipes</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/recipes</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/contact</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/contact</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/privacy</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/privacy</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.3</priority>
   </url>
 
-  <!-- JP Masala pure spice product pages (9 real products) -->
+  <!-- JP Masala Jalotra pure spice product pages (9 real products) -->
   <url>
-    <loc>https://jpmasala.in/products/guntur-reshampatti-chilli-powder</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/guntur-reshampatti-chilli-powder</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/guntur-teja-spicy-chilli-powder</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/guntur-teja-spicy-chilli-powder</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/kashmiri-red-chilli-powder</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/kashmiri-red-chilli-powder</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/pure-salem-turmeric-powder</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/pure-salem-turmeric-powder</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/fresh-dhana-jeeru-powder</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/fresh-dhana-jeeru-powder</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/special-garam-masala</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/special-garam-masala</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/tea-masala</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/tea-masala</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/akhu-jeeru-whole-cumin-seeds</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/akhu-jeeru-whole-cumin-seeds</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/products/akha-dhana-whole-coriander-seeds</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/products/akha-dhana-whole-coriander-seeds</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
 
-  <!-- Authentic Gujarati recipe pages (3 recipes) -->
+  <!-- Authentic Gujarati recipe pages (5 recipes) -->
   <url>
-    <loc>https://jpmasala.in/recipes/kadak-gujarati-masala-chai</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/recipes/kathiyawadi-sev-tameta-nu-shaak</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/recipes/everyday-gujarati-dal-tadka</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/recipes/gujarati-shahi-undhiyu</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jpmasala.in/recipes/kathiyawadi-lasaniya-bateta-nu-shaak</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://jp-masala.web.app/recipes/nh58-dhaba-style-dal-tadka</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jp-masala.web.app/recipes/rajwadi-kadak-masala-chai</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jp-masala.web.app/recipes/kathiyawadi-lasaniya-bateta-nu-shaak</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.75</priority>
   </url>
 </urlset>

@@ -6,6 +6,7 @@ import { ProductImageGallery } from '../components/products/ProductImageGallery'
 import { Button, Heading, Section } from '../components/ui';
 import {
   buildProductWhatsAppMessage,
+  getDefaultPackSize,
   getProductBySlug,
   getRelatedProducts,
 } from '../data/products';
@@ -38,7 +39,7 @@ export function ProductDetailPage() {
       return;
     }
 
-    setSelectedPackSize(product.packSizes[0] ?? '');
+    setSelectedPackSize(getDefaultPackSize(product));
 
     updatePageSeo({
       title: `${product.name} — ${SITE_INFO.brandName} | Jalotra`,
@@ -64,7 +65,10 @@ export function ProductDetailPage() {
     return <NotFoundPage />;
   }
 
-  const enquiryMessage = buildProductWhatsAppMessage(product.name);
+  const activePackSize = selectedPackSize || getDefaultPackSize(product);
+  const enquiryMessage = buildProductWhatsAppMessage(product.name, activePackSize, {
+    isPreBook: product.isPreBook,
+  });
   const whatsappUrl = buildWhatsAppEnquiryUrl(enquiryMessage);
   const relatedProducts = getRelatedProducts(product.slug, 3);
 
@@ -89,9 +93,16 @@ export function ProductDetailPage() {
 
           {/* Right: Core product information and WhatsApp enquiry */}
           <div className="lg:col-span-6">
-            <p className="font-sans text-[13px] font-semibold tracking-[0.04em] text-brand-red">
-              {product.category}
-            </p>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <p className="font-sans text-[13px] font-semibold tracking-[0.04em] text-brand-red">
+                {product.category}
+              </p>
+              {product.badge ? (
+                <span className="inline-flex items-center rounded-md border border-[#522126]/20 bg-[#C59B5F] px-2.5 py-1 font-sans text-[11px] font-bold leading-none text-[#241712]">
+                  {product.badge}
+                </span>
+              ) : null}
+            </div>
 
             <h1 className="mt-2 font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.12] text-brand-dark text-balance">
               {product.name}
@@ -99,10 +110,14 @@ export function ProductDetailPage() {
 
             <div className="mt-5 rounded-lg border border-brand-border bg-brand-cream-soft px-4 py-3.5">
               <p className="font-sans text-lg sm:text-xl font-bold text-brand-green">
-                {DIRECT_MILL_RATE_LABEL}
+                {product.isPreBook
+                  ? 'Upcoming Fresh Batch · Pre-Book on WhatsApp'
+                  : DIRECT_MILL_RATE_LABEL}
               </p>
               <p className="mt-1 font-sans text-xs leading-relaxed text-brand-ink-muted">
-                {DIRECT_MILL_RATE_NOTE}
+                {product.isPreBook
+                  ? `Reserve ${activePackSize} of our upcoming fresh Kashmiri Red Chilli Powder batch on WhatsApp — we confirm today's mill-fresh rate before dispatch.`
+                  : DIRECT_MILL_RATE_NOTE}
               </p>
             </div>
 
@@ -126,7 +141,9 @@ export function ProductDetailPage() {
                 </div>
                 <div>
                   <dt className="text-xs font-medium text-brand-ink-muted">Packaging</dt>
-                  <dd className="mt-0.5 font-semibold text-brand-dark">Zip-Lock Retail &amp; 5 kg+ Bulk</dd>
+                  <dd className="mt-0.5 font-semibold text-brand-dark">
+                    {product.retailOnly ? 'Retail Packs Only (100g & 250g)' : 'Zip-Lock Retail & 5 kg+ Bulk'}
+                  </dd>
                 </div>
                 <div>
                   <dt className="text-xs font-medium text-brand-ink-muted">Additives</dt>
@@ -143,11 +160,18 @@ export function ProductDetailPage() {
 
             {/* Pack sizes */}
             <div className="mt-7 border-t border-brand-border pt-6">
-              <p className="font-sans text-sm font-semibold text-brand-dark mb-3">Available Pack Sizes</p>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <p className="font-sans text-sm font-semibold text-brand-dark">Available Pack Sizes</p>
+                {product.retailOnly ? (
+                  <span className="font-sans text-xs font-semibold text-[#522126]">
+                    Retail Packs Only
+                  </span>
+                ) : null}
+              </div>
               {product.packSizes.length > 0 ? (
                 <div role="group" aria-label="Select pack size" className="flex flex-wrap gap-2.5">
                   {product.packSizes.map((packSize) => {
-                    const isSelected = selectedPackSize === packSize;
+                    const isSelected = activePackSize === packSize;
                     return (
                       <button
                         key={packSize}
@@ -185,7 +209,9 @@ export function ProductDetailPage() {
                   className="sm:w-auto"
                 >
                   <MessageCircle className="h-5 w-5" aria-hidden="true" />
-                  Enquire on WhatsApp
+                  {product.isPreBook
+                    ? `Pre-Book on WhatsApp (${activePackSize})`
+                    : `Enquire on WhatsApp (${activePackSize})`}
                 </Button>
               ) : (
                 <Button to="/contact" variant="whatsapp" size="lg" fullWidth className="sm:w-auto">
@@ -251,7 +277,7 @@ export function ProductDetailPage() {
       {/* Related products (up to 3 other real products) */}
       {relatedProducts.length > 0 ? (
         <Section surface="soft" spacing="default" aria-labelledby="related-products-heading">
-          <Heading as="h2" eyebrow="More from JP Masala">
+          <Heading as="h2" eyebrow={`More from ${SITE_INFO.brandName}`}>
             <span id="related-products-heading">Related Products</span>
           </Heading>
           <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">

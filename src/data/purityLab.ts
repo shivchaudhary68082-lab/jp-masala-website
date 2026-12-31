@@ -79,7 +79,7 @@ export const PURITY_LAB_SPICES: PuritySpiceConfig[] = [
       titleEn: 'Light Natural Yellow Tint',
       titleGu: 'હળવો કુદરતી પીળો રંગ',
       messageEn:
-        'Pure Salem turmeric gives a light natural yellow tint and settles evenly at the bottom.',
+        'Pure Selam turmeric (Selam Haldar) gives a light natural yellow tint and settles evenly at the bottom.',
       messageGu:
         'શુદ્ધ સાલેમ હળદર પાણીમાં હળવો કુદરતી પીળો રંગ આપે છે અને તળિયે સરખું બેસી જાય છે.',
       waterFill: '#e6c15a',
